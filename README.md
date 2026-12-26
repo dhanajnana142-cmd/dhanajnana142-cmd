@@ -4,7 +4,7 @@ B.Tech Computer Science & Engineering Student | Aspiring Software Engineer
 
 Welcome to my GitHub profile!
 
-I'm a Computer Science Engineering student passionate about technology, software development, problem-solving, and innovation.
+I'm a Computer Science Engineering student passionate about technology, Video Editing,software development, problem-solving, and innovation.
 
 My goal is to build strong foundations in Computer Science, develop impactful real-world applications, and grow into a skilled Software Engineer.
 
